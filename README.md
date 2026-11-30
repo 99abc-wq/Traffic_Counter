@@ -28,3 +28,22 @@ Traffic_Counter/
     ├── counts.csv
     ├── pedestrian_counts.csv
     └── mixed_counts.csv
+
+## Benchmark Results
+| Test Scenario | Camera Setup | Frames | Avg FPS | Vehicles (Auto / Manual) | Vehicle Accuracy | Pedestrians (Auto / Manual) 
+|Pedestrian Accuracy |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **1. Highway Traffic** (`traffic.mp4`) | Fixed elevated | 348 | 16.05 | 15 / 15 | 100.00% | 0 / 0 | 100.00% |
+| **2. Crowded Street** (`pedestrians.mp4`) | Moving POV | 399 | 16.51 | 1 / 1 | 100.00% | 6 / 8 | 75.00% |
+| **3. Urban Crosswalk** (`traffic-1.mp4`) | Fixed overhead | 1,280 | 16.37 | 13 / 14 | 92.86% | 29 / 31 | 93.55% |
+| **Total / Aggregate** | — | **2,027** | **16.31** | **29 / 30** | **96.67%** | **35 / 39** | **89.74%** |
+
+### Visual Output Samples
+
+| Highway Traffic | Crowded Street (Foreground) | Crowded Street (Mid-Line) |
+| :---: | :---: | :---: |
+| ![Highway Output](assets/Highway.png) | ![Street Foreground](assets/street_foreground.png) | ![Street Mid-Line](assets/street_midline.png) |
+
+| Crosswalk Line Setup | Crosswalk Diagonal | Crosswalk Final HUD |
+| :---: | :---: | :---: |
+| ![Crosswalk Setup](assets/crosswalk_line_setup.png) | ![Crosswalk Diagonal](assets/crosswalk_diagonal.png) | ![Crosswalk Final](assets/crosswalk_final_hud.png) |
