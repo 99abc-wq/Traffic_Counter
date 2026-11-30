@@ -1,0 +1,16 @@
+frame_no,video_time_sec,track_id,class_name,category,direction
+3,0.1,8,car,Vehicle,IN
+52,1.73,11,car,Vehicle,IN
+67,2.23,4,car,Vehicle,OUT
+127,4.23,3,car,Vehicle,OUT
+130,4.33,82,car,Vehicle,IN
+142,4.73,41,car,Vehicle,IN
+143,4.77,155,car,Vehicle,OUT
+163,5.43,189,car,Vehicle,IN
+197,6.57,67,car,Vehicle,OUT
+240,8.0,95,car,Vehicle,OUT
+282,9.4,173,car,Vehicle,OUT
+293,9.77,252,car,Vehicle,OUT
+313,10.43,259,car,Vehicle,IN
+323,10.77,311,car,Vehicle,IN
+337,11.23,230,car,Vehicle,OUT

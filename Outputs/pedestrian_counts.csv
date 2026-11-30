@@ -1,0 +1,8 @@
+frame_no,video_time_sec,track_id,class_name,category,direction
+8,0.32,2,car,Vehicle,OUT
+94,3.76,1,person,Pedestrian,OUT
+164,6.56,70,person,Pedestrian,OUT
+203,8.12,13,person,Pedestrian,OUT
+211,8.44,3,person,Pedestrian,OUT
+240,9.6,312,person,Pedestrian,IN
+344,13.76,138,person,Pedestrian,OUT
