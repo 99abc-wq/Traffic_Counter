@@ -30,8 +30,8 @@ Traffic_Counter/
     └── mixed_counts.csv
 
 ## Benchmark Results
-| Test Scenario | Camera Setup | Frames | Avg FPS | Vehicles (Auto / Manual) | Vehicle Accuracy | Pedestrians (Auto / Manual) 
-|Pedestrian Accuracy |
+
+| Test Scenario | Camera Setup | Frames | Avg FPS | Vehicles (Auto / Manual) | Vehicle Accuracy | Pedestrians (Auto / Manual) | Pedestrian Accuracy |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **1. Highway Traffic** (`traffic.mp4`) | Fixed elevated | 348 | 16.05 | 15 / 15 | 100.00% | 0 / 0 | 100.00% |
 | **2. Crowded Street** (`pedestrians.mp4`) | Moving POV | 399 | 16.51 | 1 / 1 | 100.00% | 6 / 8 | 75.00% |
