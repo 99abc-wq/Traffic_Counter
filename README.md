@@ -28,6 +28,7 @@ Traffic_Counter/
     ├── counts.csv
     ├── pedestrian_counts.csv
     └── mixed_counts.csv
+```
 
 ## Benchmark Results
 
